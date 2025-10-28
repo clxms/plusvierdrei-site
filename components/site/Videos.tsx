@@ -4,7 +4,7 @@ import { Container } from './Sections'
 import { ChevronRight } from 'lucide-react'
 
 const videos = [
-  { id: '1', title: 'Live @ Vienna', yt: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id: '1', title: 'Da Hofa', yt: 'https://youtube.com/watch?v=UF1EluwlATU' },
   { id: '2', title: 'Studio Session', yt: 'https://www.youtube.com/embed/aqz-KE-bpKQ' },
   { id: '3', title: 'Highlights', yt: 'https://www.youtube.com/embed/tgbNymZ7vqY' }
 ]
